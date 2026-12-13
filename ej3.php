@@ -21,10 +21,10 @@
     </tr>
     <?php
     $empleados = [
-        new Empleado("Ana", 3, 5),     // 300 € -> AddSal
-        new Empleado("Luis", 12, 8),   // > 6 h -> AddWork
-        new Empleado("Marta", 2, 8),   // 320 € y > 6 h -> ambos
-        new Empleado("Pedro", 10, 6),  // ninguno
+        new Empleado("Ana", 3, 5),
+        new Empleado("Luis", 12, 8),
+        new Empleado("Marta", 2, 8),
+        new Empleado("Pedro", 10, 6),
     ];
 
     foreach ($empleados as $empleado) {
