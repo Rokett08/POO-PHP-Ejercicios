@@ -13,7 +13,7 @@ $triangulos = [
     [3, 4, 5],
     [6, 6, 6],
     [7, 8, 10],
-    [1, 2, 10], // no es un triángulo válido
+    [1, 2, 10],
 ];
 
 foreach ($triangulos as [$a, $b, $c]) {
