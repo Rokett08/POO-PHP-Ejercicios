@@ -1,7 +1,6 @@
 <?php
 require_once 'clases/Complex.php';
 
-// Valores del formulario (se mantienen tras enviar)
 $campos = ['a', 'b', 'c', 'd'];
 $valores = [];
 $errores = [];
