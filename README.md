@@ -28,3 +28,20 @@ y abre <http://localhost:8000> en el navegador. También funciona copiando la ca
   - (a + bj) − (c + dj) = (a − c) + (b − d)j
   - (a + bj) · (c + dj) = (ac − bd) + (ad + bc)j
 - **Ejercicio 5:** las dimensiones de las matrices son aleatorias (2 o 3), así que al recargar aparecen casos en los que no se pueden sumar o multiplicar.
+
+## AP62 · Herencia
+
+En la carpeta `AP62/`, una subcarpeta por actividad (cada una con su `index.php`):
+
+| Actividad | Qué practica | Página |
+|---|---|---|
+| 1. `Animal`, `Perro` y `Gato` con `hacerSonido()` | `extends`, sobrescritura, polimorfismo | `AP62/actividad1/index.php` |
+| 2. Constructor con `$nombre` y `presentacion()` | `parent::__construct()`, reutilizar métodos del padre | `AP62/actividad2/index.php` |
+| 3. Clases en `src/` cargadas con `spl_autoload_register` | autoloader, convención clase → archivo, "sobrecarga" con `__call()` | `AP62/actividad3/index.php` |
+
+Salida de la actividad 3:
+
+```
+Soy un perro llamado Toby: Guau
+Soy un gato llamado Uñitas: Miau
+```

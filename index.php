@@ -14,5 +14,11 @@
     <li><a href="ej4.php">Complex: suma, diferencia y producto de complejos</a></li>
     <li><a href="ej5.php">Matrix: suma y multiplicación de matrices</a></li>
 </ol>
+<h2>AP62 · Herencia</h2>
+<ol>
+    <li><a href="AP62/actividad1/index.php">Herencia básica: Animal, Perro y Gato</a></li>
+    <li><a href="AP62/actividad2/index.php">Constructor en herencia</a></li>
+    <li><a href="AP62/actividad3/index.php">Herencia + autoloader + sobrecarga</a></li>
+</ol>
 </body>
 </html>
